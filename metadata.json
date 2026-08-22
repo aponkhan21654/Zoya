@@ -1,0 +1,7 @@
+{
+  "name": "Zoya AI Assistant",
+  "description": "Real-time voice-to-voice AI companion and system automation assistant with a sharp, witty persona.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+

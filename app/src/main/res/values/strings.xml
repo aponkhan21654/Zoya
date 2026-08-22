@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Zoya AI Assistant</string>
+    <string name="zoya_status_idle">IDLE</string>
+    <string name="zoya_status_connecting">CONNECTING</string>
+    <string name="zoya_status_listening">LISTENING</string>
+    <string name="zoya_status_speaking">SPEAKING</string>
+    <string name="zoya_status_thinking">THINKING</string>
+    <string name="service_notification_title">Zoya AI Assistant Active</string>
+    <string name="service_notification_desc">Listening for commands &amp; system automation</string>
+    <string name="accessibility_service_label">Zoya System Automation</string>
+    <string name="accessibility_service_description">Enables Zoya to automate navigation, search inside apps, and execute voice commands.</string>
+</resources>
